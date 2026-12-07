@@ -1,0 +1,36 @@
+<!-- software-factory:begin -->
+## Project context
+
+{{PROJECT_SUMMARY}}
+
+{{PROJECT_DOCUMENT_MAP}}
+
+Before making a change, read the relevant project documents, scoped repository
+instructions, and approved feature specification. Ask about conflicting or
+missing requirements rather than guessing.
+
+## Work and verification
+
+{{VERIFIED_COMMAND_TABLE}}
+
+Use one bounded work item and a working branch. Propose a plan for approval before
+implementation. Map each acceptance criterion to observable evidence. Run focused
+checks while iterating and the required checks before handing off.
+Report missing, failed, or unrun checks explicitly; do not weaken assertions to
+make the result pass.
+
+{{PROJECT_CONVENTIONS}}
+
+## Boundaries and handoff
+
+{{PROTECTED_PATHS_AND_APPROVALS}}
+
+Do not expand scope, add dependencies, change CI/security policy, access secrets,
+or make external mutations without authorization. Stop when requirements conflict,
+a protected boundary must change, or required checks cannot run.
+{{RETRY_POLICY}}
+
+Produce a reviewable diff or an authorized draft PR with acceptance evidence,
+check results, unresolved risks, and decisions needed from a human.
+Do not merge or deploy without explicit human authorization.
+<!-- software-factory:end -->

@@ -29,6 +29,10 @@ ln -s "$PWD/skills/grill-doc" ~/.agents/skills/grill-doc
 - **[grill-doc](skills/grill-doc/SKILL.md)** — Ruthlessly tighten a prose document until
   every word earns its place: decompose paragraph → sentence → word, validate each cut or
   swap upward to the whole doc, and loop to a fixed point.
+- **[init-software-factory](skills/init-software-factory/SKILL.md)** — Initialize a
+  selected Git project for a Copilot-driven software factory: inspect its conventions,
+  propose tailored instructions/docs/spec templates, and apply approved additions
+  without overwriting existing guidance or running Git.
 
 ## Adding a skill
 

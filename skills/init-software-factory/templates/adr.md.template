@@ -1,0 +1,26 @@
+# ADR template: [Decision title]
+
+Status: Template - not an accepted decision.
+
+Copy into a new decision record using this project's naming convention.
+Mark the copy Proposed until a human decision owner accepts it.
+
+## Context
+
+[What problem or constraint requires a decision?]
+
+## Options considered
+
+[Alternatives and relevant tradeoffs.]
+
+## Decision
+
+[Chosen option, decision owner, and rationale; leave Proposed if undecided.]
+
+## Consequences
+
+[Benefits, costs, risks, and follow-up work.]
+
+## Evidence
+
+[Relevant source paths, experiments, specifications, or external references.]

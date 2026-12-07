@@ -1,0 +1,30 @@
+# Runbook
+
+Never put credentials, tokens, or real customer data in this document.
+Distinguish a documented procedure from one actually exercised.
+
+## Local setup, start, and verification
+
+{{LOCAL_DEVELOPMENT}}
+
+{{VERIFIED_COMMAND_TABLE}}
+
+## Configuration and dependencies
+
+{{CONFIGURATION_REQUIREMENTS}}
+
+## Release and staging
+
+{{RELEASE_PROCEDURE}}
+
+## Observe and troubleshoot
+
+{{OBSERVABILITY_PROCEDURE}}
+
+## Roll back and recover
+
+{{RECOVERY_PROCEDURE}}
+
+## Owners and unresolved readiness gaps
+
+{{OPERATIONAL_OWNERS_AND_GAPS}}

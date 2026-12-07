@@ -7,11 +7,13 @@ There is no application to build — the deliverable is the skills themselves.
 
 ```
 skills/<name>/SKILL.md   one skill per folder (pure markdown)
+skills/<name>/templates/ optional bundled scaffolding resources
 scripts/link-skills.sh   non-destructive symlink installer
 ```
 
-A skill may add `REFERENCE.md` / `EXAMPLES.md` and a `scripts/` subfolder, but only when
-warranted (see below).
+A skill may add `REFERENCE.md` / `EXAMPLES.md`, a `templates/` directory, and a
+`scripts/` subfolder, but only when warranted (see below). Keep the whole skill
+folder portable; resource paths are relative to it.
 
 ## SKILL.md convention
 
@@ -46,6 +48,8 @@ warranted (see below).
 - **Skills never run git.** The user drives all git operations.
 - **Skills act only on material the user explicitly points them at** — never scan the repo
   and pick files on their own.
+- For an initializer, an explicitly selected project directory is the scoped material;
+  inspect only the files needed to propose initialization.
 - **Edits require approval** and are applied in place; the skill reports what changed.
 
 ## Validating changes

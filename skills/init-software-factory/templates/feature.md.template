@@ -1,0 +1,61 @@
+# Feature template: [Outcome]
+
+Status: Template - not approved for implementation.
+
+Copy into a real feature specification using this project's naming convention.
+The copy starts Draft. A human must approve scope and design before implementation.
+Instructions here describe the template, not the status of an actual feature.
+
+## Requirements: what and why
+
+### User and outcome
+
+[Who needs this, what problem does it solve, and what observable outcome matters?]
+
+### Scope and non-goals
+
+[Explicit inclusions and exclusions.]
+
+### Acceptance criteria
+
+| ID | Input or condition | Expected observable behavior |
+|---|---|---|
+| AC-1 | [Concrete input/condition] | [Checkable result] |
+
+### Edge cases and failure behavior
+
+[Invalid inputs, empty states, persistence, authorization, concurrency, and
+recovery as applicable. Mark irrelevant areas explicitly.]
+
+## Design: how
+
+### Approach and boundaries
+
+[Components, interfaces, data changes, and protected paths affected.]
+
+### Alternatives and decisions
+
+[Tradeoffs and links to any relevant ADRs.]
+
+### Risks and rollout
+
+[Verification approach, rollout/rollback concerns, and human decisions needed.]
+
+## Tasks: execution
+
+- [ ] T1: Add a check demonstrating AC-1 fails before implementation.
+- [ ] T2: Implement the smallest approved change satisfying AC-1.
+- [ ] T3: Run focused and required checks; record actual results.
+- [ ] T4: Obtain independent acceptance evidence and human review.
+
+[Replace these starter tasks with bounded project-specific tasks and dependencies.]
+
+## Acceptance evidence and handoff
+
+| Criterion | Check or observation | Actual result | Evidence location |
+|---|---|---|---|
+| AC-1 | [Exact command or procedure] | Not run | [Artifact/log/reference] |
+
+List unresolved risks and missing checks. Do not mark the feature complete if a
+required criterion or check is unresolved. A draft PR is a handoff, not permission
+to merge or release.

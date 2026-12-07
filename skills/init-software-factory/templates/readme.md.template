@@ -1,0 +1,17 @@
+# {{PROJECT_NAME}}
+
+{{PROJECT_SUMMARY}}
+
+## Development
+
+{{LOCAL_DEVELOPMENT}}
+
+## Verification
+
+{{VERIFIED_COMMAND_TABLE}}
+
+## Project guide
+
+{{PROJECT_DOCUMENT_MAP}}
+
+{{READINESS_GAPS}}

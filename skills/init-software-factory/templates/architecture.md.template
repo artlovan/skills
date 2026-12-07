@@ -1,0 +1,23 @@
+# Architecture
+
+Describe observed structure separately from proposed changes.
+
+## Components and boundaries
+
+{{COMPONENTS_AND_BOUNDARIES}}
+
+## Data flow and external dependencies
+
+{{DATA_FLOW_AND_DEPENDENCIES}}
+
+## Runtime and local environment
+
+{{RUNTIME_AND_ENVIRONMENT}}
+
+## Constraints and sensitive areas
+
+{{ARCHITECTURAL_CONSTRAINTS}}
+
+## Evidence and unknowns
+
+{{ARCHITECTURE_EVIDENCE_AND_UNKNOWNS}}

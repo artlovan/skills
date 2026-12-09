@@ -2,8 +2,14 @@
 
 Status: Template - not an accepted decision.
 
-Copy into a new decision record using this project's naming convention.
-Mark the copy Proposed until a human decision owner accepts it.
+Copy into a new decision record using this project's naming convention, with:
+
+- Status: Proposed | Proposed - needs review | Accepted | Superseded by [record]
+- Date: [YYYY-MM-DD]
+- Deciders: [decision owner]
+
+Mark the copy Proposed until a human decision owner accepts it. Edit a Proposed record in
+place; supersede an Accepted one with a new record instead of rewriting it.
 
 ## Context
 

@@ -24,14 +24,16 @@ Instructions here describe the template, not the status of an actual feature.
 
 ### Edge cases and failure behavior
 
-[Invalid inputs, empty states, persistence, authorization, concurrency, and
-recovery as applicable. Mark irrelevant areas explicitly.]
+[Invalid inputs, empty states, persistence, authorization, concurrency, recovery,
+and data, caches, settings or files written by earlier versions, as applicable. Mark
+irrelevant areas explicitly.]
 
 ## Design: how
 
 ### Approach and boundaries
 
-[Components, interfaces, data changes, and protected paths affected.]
+[Components, interfaces, data changes, and protected paths affected. For user-facing
+changes, a sketch or screenshot of each screen state.]
 
 ### Alternatives and decisions
 
@@ -39,11 +41,22 @@ recovery as applicable. Mark irrelevant areas explicitly.]
 
 ### Risks and rollout
 
-[Verification approach, rollout/rollback concerns, and human decisions needed.]
+[Verification approach, rollout/rollback concerns, and human decisions needed. Name the
+three design decisions you are least confident about.]
+
+### Dependencies to approve (optional)
+
+[New or upgraded dependencies, why each is needed, and the alternative without it.]
+
+### Owner actions (optional)
+
+[Steps only a human can perform, such as creating accounts, repositories, permissions or
+settings an API cannot change. List them before implementation starts.]
 
 ## Tasks: execution
 
-- [ ] T1: Add a check demonstrating AC-1 fails before implementation.
+- [ ] T1: Add a check demonstrating AC-1 fails before implementation (for a bug fix: the
+      test fails without the fix).
 - [ ] T2: Implement the smallest approved change satisfying AC-1.
 - [ ] T3: Run focused and required checks; record actual results.
 - [ ] T4: Obtain independent acceptance evidence and human review.
@@ -59,3 +72,7 @@ recovery as applicable. Mark irrelevant areas explicitly.]
 List unresolved risks and missing checks. Do not mark the feature complete if a
 required criterion or check is unresolved. A draft PR is a handoff, not permission
 to merge or release.
+
+## Change notes (optional)
+
+[Dated changes to scope or design after approval, and who approved each.]

@@ -14,9 +14,18 @@ correctness.
 ## Definition of done
 
 - Approved acceptance criteria have observable evidence.
+- Tests assert behavior stated in the approved specification. A bug fix includes a test that
+  fails without the fix and passes with it; both runs are recorded.
 - The diff stays within the approved scope.
 - Required checks pass; missing or skipped checks are not reported as passing.
-- Relevant documentation reflects the change.
+- Documentation follows the change, and the handoff lists each document updated or why none
+  was needed:
+  - a change that implements behavior updates its specification's evidence and the
+    architecture, runbook, and product documents it affects;
+  - a change that only records a decision does not describe unbuilt behavior as existing;
+  - a change to behavior an earlier specification describes updates that specification.
+  Decision records track status; reviewers verify documentation through the diff and handoff.
+- Before handoff, a reviewer with no session history reads the diff against the specification.
 - A human receives the evidence, remaining risks, and explicit release decision.
 
 {{VERIFIED_COMMAND_TABLE}}

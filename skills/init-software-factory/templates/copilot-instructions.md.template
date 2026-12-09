@@ -5,9 +5,10 @@
 
 {{PROJECT_DOCUMENT_MAP}}
 
-Before making a change, read the relevant project documents, scoped repository
-instructions, and approved feature specification. Ask about conflicting or
-missing requirements rather than guessing.
+Before making a change, read the engineering principles (or equivalent working
+contract) identified in the document map, along with the relevant project
+documents, scoped repository instructions, and approved feature specification.
+Ask about conflicting or missing requirements rather than guessing.
 
 ## Work and verification
 

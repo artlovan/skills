@@ -11,6 +11,24 @@ correctness.
 
 {{PROJECT_CONVENTIONS}}
 
+## Prevent repeat work and failures
+
+- **Reuse before automating.** Recurrence is a reason to look for reuse, not to
+  create a tool. Use an existing command or script; extend the canonical tool for
+  close variants rather than adding a parallel one. Propose a new tool only for a
+  demonstrated, recurring, deterministic task that existing tools cannot
+  reasonably cover and where gains in safety, repeatability, or token cost
+  outweigh maintenance. Get approval before adding it.
+- **Fix the cause, not the symptom.** Trace failures to their source and fix the
+  underlying cause within the approved scope. Add regression coverage for the
+  failure class where feasible. If the root fix is out of scope, label any
+  workaround and propose a follow-up.
+- **Prefer prevention over detection.** When deciding where to uphold a rule,
+  consider architecture first, then types, lint, tests, and finally docs.
+  Choose the simplest effective layer. This is a preference, not an
+  implementation sequence: a regression test can come first, and docs explain
+  rules rather than enforce them.
+
 ## Definition of done
 
 - Approved acceptance criteria have observable evidence.

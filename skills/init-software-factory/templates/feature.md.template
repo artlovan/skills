@@ -44,6 +44,12 @@ changes, a sketch or screenshot of each screen state.]
 [Verification approach, rollout/rollback concerns, and human decisions needed. Name the
 three design decisions you are least confident about.]
 
+### Rules the owner did not ask for
+
+[Every limit, default, restriction or requirement this spec introduces that the owner did not
+state: what it is, why, and what happens without it (for example a maximum count, a size cap, or
+a default that hides data). Write "None" if there are none, and repeat the list in the handoff.]
+
 ### Dependencies to approve (optional)
 
 [New or upgraded dependencies, why each is needed, and the alternative without it.]

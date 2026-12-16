@@ -57,7 +57,7 @@ Do not expose credentials or assume a branch/worktree is a security sandbox.
 Do not change factory policy or acceptance checks to approve your own work.
 A limit, default, restriction or requirement the owner did not state is a
 decision: propose it in the spec with its reason and name it when asking for
-approval, never only in code. Prefer no limit; never let one hide user data.
+approval, never only in code.
 
 ## Stop conditions
 
